@@ -34,7 +34,7 @@
       "@id": "https://www.vyrogenetics.com/#org",
       "name": "Vyrogenetics",
       "url": "https://www.vyrogenetics.com/",
-      "logo": "https://www.vyrogenetics.com/img/VYROGENETICS%20DNA%20Logo.png",
+      "logo": "https://www.vyrogenetics.com/VYROGENETICS%20DNA%20Logo.png",
       "email": "vyrogenetics@gmail.com",
       "description": "Vyrogenetics is the coaching brand of Pranav Salekar, offering science-led performance coaching, blood biomarker guidance, and sport-specific prep for athletes who want to compete and perform.",
       "founder": { "@id": "https://www.vyrogenetics.com/#pranav" },
@@ -82,7 +82,7 @@
       "@id": "https://www.vyrogenetics.com/#pranav",
       "name": "Pranav Salekar",
       "jobTitle": "Prep Coach & Health Strategist",
-      "image": "https://www.vyrogenetics.com/img/P1.png",
+      "image": "https://www.vyrogenetics.com/P1.png",
       "url": "https://www.vyrogenetics.com/#about",
       "worksFor": { "@id": "https://www.vyrogenetics.com/#org" },
       "knowsAbout": [
@@ -2619,8 +2619,8 @@ footer.footer { position: relative; z-index: 1; }
 <div class="hero-scene" id="hero-scene" aria-hidden="true">
   <!-- SWAP POINT: change src to your preferred background video -->
   <video id="hero-video" autoplay muted loop playsinline preload="auto">
-    <source src="img/vg1.mp4" type="video/mp4" media="(max-width:640px)">
-    <source src="img/vg.mp4"  type="video/mp4">
+    <source src="vg1.mp4" type="video/mp4" media="(max-width:640px)">
+    <source src="vg.mp4"  type="video/mp4">
   </video>
 </div>
 
@@ -2696,7 +2696,7 @@ footer.footer { position: relative; z-index: 1; }
 
       <div class="about-left">
         <figure class="portrait sr">
-          <img src="img/P1.png" alt="Pranav Salekar, Prep Coach and Health Strategist" loading="lazy" decoding="async" width="640" height="800">
+          <img src="P1.png" alt="Pranav Salekar, Prep Coach and Health Strategist" loading="lazy" decoding="async" width="640" height="800">
           <figcaption>Prep Coach · Pranav Salekar</figcaption>
         </figure>
 
@@ -2841,9 +2841,9 @@ footer.footer { position: relative; z-index: 1; }
       <div class="who-vid-wrap" aria-hidden="true">
         <picture>
           <!-- mobile (≤640px): vg3.png -->
-          <source srcset="img/vg3.png" media="(max-width:640px)">
+          <source srcset="vg3.png" media="(max-width:640px)">
           <!-- desktop: vg2.png -->
-          <img src="img/vg2.png" alt="" loading="lazy" decoding="async">
+          <img src="vg2.png" alt="" loading="lazy" decoding="async">
         </picture>
       </div>
 
@@ -3730,8 +3730,8 @@ footer.footer { position: relative; z-index: 1; }
      ============================================================ */
   const heroVid = $('#hero-video');
   if (heroVid) {
-    const H_MOB  = 'img/vg1.mp4';
-    const H_DESK = 'img/vg.mp4';
+    const H_MOB  = 'vg1.mp4';
+    const H_DESK = 'vg.mp4';
     const mq = matchMedia('(max-width:640px)');
 
     const setHeroSrc = isMobile => {
